@@ -35,15 +35,16 @@ Soy un apasionado ingeniero de software con una sólida experiencia en el desarr
 Si quieres conocer más sobre mis reflexiones y aprendizajes, te invito a visitar mi blog: [Unos pergaminos perdidos](https://unospergaminosperdidos.blogspot.com)
 
 ### Conécta conmigo
-* **[GitHub](https://github.com/homero1507)**
+* **[Personal web](antoniocvargaso.dev)**
+* **[GitHub](https://github.com/antoniocvargaso)**
 * **[LinkedIn](https://www.linkedin.com/in/antonio-carlos-vargas-ortiz/)**
-* **[X](https://x.com/homero1507)**
+* **[X](https://x.com/antoniocvargaso)**
 * **[Facebook](https://www.facebook.com/acvargasortiz)**
-* **[Instagram](https://www.instagram.com/acvaror/)**
-* **[Email](inganthonyvargas@gmail.com)**
+* **[Instagram](https://www.instagram.com/antoniocvargas)**
+* **[Email](antoniocvargaso@gmail.com)**
 
 ### Un poco más sobre mí
-Soy un gran fan de El Señor de los Anillos y Sherlock Holmes. Disfruto de la buena literatura y de los desafíos intelectuales. En mi tiempo libre me gusta explorar nuevos lugares, jugar videojuegos y pasar tiempo en la naturaleza.
+Soy un gran fan de El Señor de los Anillos y Sherlock Holmes. Disfruto de la buena literatura, del tiempo con mi familia y de los desafíos intelectuales. En mi tiempo libre me gusta explorar nuevos lugares, jugar videojuegos, ajedrez y pasar tiempo en la naturaleza.
 
 **¡Siempre abierto a nuevas oportunidades!**
 

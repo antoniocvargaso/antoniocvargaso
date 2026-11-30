@@ -35,7 +35,7 @@ Soy un apasionado ingeniero de software con una sólida experiencia en el desarr
 Si quieres conocer más sobre mis reflexiones y aprendizajes, te invito a visitar mi blog: [Unos pergaminos perdidos](https://unospergaminosperdidos.blogspot.com)
 
 ### Conécta conmigo
-* **[Personal web](antoniocvargaso.dev)**
+* **[antoniocvargaso.dev](https://antoniocvargaso.dev/)**
 * **[GitHub](https://github.com/antoniocvargaso)**
 * **[LinkedIn](https://www.linkedin.com/in/antonio-carlos-vargas-ortiz/)**
 * **[X](https://x.com/antoniocvargaso)**
@@ -48,7 +48,7 @@ Soy un gran fan de El Señor de los Anillos y Sherlock Holmes. Disfruto de la bu
 
 **¡Siempre abierto a nuevas oportunidades!**
 
-- 👯 I am collaborating with [Certero] (https://github.com/CERTERO-SOLUCIONES-DIGITALES) - [NodoIA](https://github.com/nodoia-sas)
+- 👯 I am collaborating with [Certero](https://github.com/CERTERO-SOLUCIONES-DIGITALES) - [NodoIA](https://github.com/nodoia-sas)
 - 🤔 I’m looking for help with ...
 - 😄 Pronouns: He/Him - Él
 

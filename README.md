@@ -48,6 +48,10 @@ Soy un gran fan de El Señor de los Anillos y Sherlock Holmes. Disfruto de la bu
 
 **¡Siempre abierto a nuevas oportunidades!**
 
+- 👯 I am collaborating with [Certero] (https://github.com/CERTERO-SOLUCIONES-DIGITALES) - [NodoIA](https://github.com/nodoia-sas)
+- 🤔 I’m looking for help with ...
+- 😄 Pronouns: He/Him - Él
+
 <!--
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...

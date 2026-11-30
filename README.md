@@ -5,7 +5,7 @@ Soy un apasionado ingeniero de software con una sólida experiencia en el desarr
 
 **💬 preguntame sobre:**
 
-* **Backend:** Java, Python, Go
+* **Backend:** Java (Spring boot, Quarkus), Python, Go
 * **Frontend:** JavaScript, TypeScript, Angular, React
 * **Bases de datos:** SQL, NoSQL
 * **Cloud:** AWS, Azure
@@ -14,14 +14,14 @@ Soy un apasionado ingeniero de software con una sólida experiencia en el desarr
 
 **🌱 Estudio y aprendo sobre:**
 
-* **Desarrollo:** Diseño de arquitecturas, microservicios, optimización de rendimiento
+* **Desarrollo:** Diseño de arquitecturas, microservicios, optimización de rendimiento, Cloud
 * **Liderazgo:** Gestión de equipos, mentoring, resolución de conflictos
-* **Aprendizaje:** Nuevas tecnologías, metodologías ágiles, mejores prácticas
+* **Aprendizaje:** Nuevas tecnologías, metodologías ágiles, mejores prácticas, GenIA
 
 **⚡ Me divierte:**  
 * **Lectura:** Novelas, ficción, biografias
 * **Escritura:** Poemas, Canciones, Historias
-* **Videojuegos:** EA Sport FC 24, NFS, Halo, F1
+* **Videojuegos:** EA Sport FC, NFS, Halo, F1
 * **Senderismo:** Parques, Ciudad, Montañas, Playa
 * **Viajes:** Conducir, Nuevos lugares, Videojuegos, Senderismo, Viajes  
 
